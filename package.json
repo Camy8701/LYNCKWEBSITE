@@ -16,5 +16,8 @@
   "devDependencies": {
     "clean-css-cli": "^5.6.3",
     "tailwindcss": "^3.4.0"
+  },
+  "dependencies": {
+    "@vercel/analytics": "^1.6.1"
   }
 }
